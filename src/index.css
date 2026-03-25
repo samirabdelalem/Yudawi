@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%; 
+    --foreground: 215 32% 17%; 
+
+    --card: 0 0% 100%; 
+    --card-foreground: 215 32% 17%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 32% 17%;
+
+    --primary: 224 84% 54%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96.1%; 
+    --secondary-foreground: 215 32% 17%;
+
+    --muted: 220 7% 45%;
+    --muted-foreground: 220 7% 45%;
+
+    --accent: 34 94% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 224 84% 54%;
+
+    --radius: 0.25rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Tajawal', sans-serif !important;
+  }
+  
+  h1, h2, h3, h4, h5, h6, p, span, a, button, input {
+    font-family: 'Tajawal', sans-serif !important;
+  }
+
+  /* Force disable italic everywhere */
+  .italic {
+    font-style: normal !important;
+  }
+  em {
+    font-style: normal !important;
+  }
+  i {
+    font-style: normal !important;
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
